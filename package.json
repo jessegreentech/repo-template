@@ -19,9 +19,9 @@
     "visual:evidence": "playwright test --config visual/playwright.config.ts evidence.spec.ts"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.15",
-    "@playwright/test": "1.65.1",
+    "@biomejs/biome": "2.6.12",
+    "@playwright/test": "1.66.1",
     "@types/node": "22.20.8",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
