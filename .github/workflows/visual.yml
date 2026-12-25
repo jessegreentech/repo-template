@@ -56,7 +56,8 @@ jobs:
     # repository. Forks and Dependabot get no write token and never reach it.
     if: >-
       needs.project-config.outputs.has_ui == 'true' &&
-      github.event.pull_request.head.repo.full_name == github.repository
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.user.login != 'dependabot[bot]'
     runs-on: ubuntu-latest
     continue-on-error: true
     concurrency:
@@ -91,7 +92,8 @@ jobs:
     if: >-
       needs.project-config.outputs.has_ui == 'true' &&
       needs.project-config.outputs.preview_deploy != '' &&
-      github.event.pull_request.head.repo.full_name == github.repository
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.user.login != 'dependabot[bot]'
     runs-on: [self-hosted, homelab]
     continue-on-error: true
     permissions:
