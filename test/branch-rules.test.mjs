@@ -29,6 +29,10 @@ test("rejects branches with the wrong target", () => {
     pullRequestBranchError("release/1.2.3", "develop"),
     /must target main/,
   );
+  assert.match(
+    pullRequestBranchError("hotfix/fix-crash", "develop"),
+    /must target main/,
+  );
 });
 
 test("rejects branch names outside the convention", () => {
