@@ -41,7 +41,7 @@ for template releases; tag releases `vMAJOR.MINOR.PATCH`.
 
 ## Run locally
 
-Requirements: Git, Node.js 22.6 or later, and npm. From a fresh clone outside
+Requirements: Git, Node.js 22.18 or later, and npm. From a fresh clone outside
 a devcontainer:
 
 ```sh
