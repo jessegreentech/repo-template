@@ -53,7 +53,7 @@ jobs:
     name: Create missing baselines
     needs: project-config
     # Writes to the pull request branch, so only for pull requests from this
-    # repository. Forks and Dependabot get no write token and never reach it.
+    # repository. Forks  get no write token and never reach it.
     if: >-
       needs.project-config.outputs.has_ui == 'true' &&
       github.event.pull_request.head.repo.full_name == github.repository &&
